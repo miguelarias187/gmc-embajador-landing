@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "media": {
+    "enabled": true,
+    "video": "./media/presentacion-miguel-720.mp4",
+    "poster": "./media/presentacion-miguel-poster.jpg"
+  },
+  "analytics": {
+    "provider": "none",
+    "endpoint": null
+  },
+  "builtAt": "2026-11-22T21:41:45.067Z",
+  "candidate": false
+}
