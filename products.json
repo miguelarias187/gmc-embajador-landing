@@ -1,99 +1,311 @@
 {
-  "version": "0.2.0",
-  "catalogDate": "2026-11-15",
-  "catalogSource": "Catálogo Hotmart CRM 2026-11-15.1 (02_Productos_y_Comisiones/Catalogo_Hotmart_CRM.json)",
-  "linksCheckedOn": "2026-11-22",
-  "products": [
+ "version": "0.2.0",
+ "products": [
+  {
+   "slug": "cumbre",
+   "name": "Cumbre Millonarios Conscientes",
+   "category": "Inmersión presencial",
+   "summary": "Inmersión presencial de dos días del ecosistema de Javi Rodríguez. Cada sede tiene entradas General, VIP y Platino.",
+   "details": [
+    "Dos días presenciales por sede",
+    "Entradas General, VIP y Platino",
+    "El precio de cada entrada puede cambiar por tramos: confírmalo en Hotmart"
+   ],
+   "offers": [
     {
-      "slug": "cumbre",
-      "productId": "4311040",
-      "productKey": "CUMBRE",
-      "name": "Cumbre Millonarios Conscientes",
-      "category": "Inmersión presencial",
-      "summary": "Inmersión presencial de dos días del ecosistema de Javi Rodríguez. Cada sede tiene entradas General, VIP y Platino.",
-      "details": ["Dos días presenciales por sede", "Entradas General, VIP y Platino", "El precio de cada entrada puede cambiar por tramos: confírmalo en Hotmart"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "cumbre-1", "variantId": "HM-4311040-CUMBRE-ESPANA-2026-GENERAL", "label": "España · General", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=487d", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "0foqvotp", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE ESPAÑA 2026 - GENERAL A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2027-01-30", "endsOn": "2027-01-31", "venue": "Casino Aranjuez, Madrid", "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"},
-        {"key": "cumbre-2", "variantId": "HM-4311040-CUMBRE-ESPANA-2026-VIP", "label": "España · VIP", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=7dac", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "i58fxx4c", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE ESPAÑA 2026 - VIP A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2027-01-30", "endsOn": "2027-01-31", "venue": "Casino Aranjuez, Madrid", "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"},
-        {"key": "cumbre-3", "variantId": "HM-4311040-CUMBRE-ESPANA-2026-PLATINO", "label": "España · Platino", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=a2ef", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "n19kvi2t", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE ESPAÑA 2026 - PLATINO A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2027-01-30", "endsOn": "2027-01-31", "venue": "Casino Aranjuez, Madrid", "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"},
-        {"key": "cumbre-4", "variantId": "HM-4311040-CUMBRE-GUATEMALA-2026-GENERAL", "label": "Guatemala · General", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=e1bd", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "9lxx48yw", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE GUATEMALA 2026 - GENERAL A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2026-11-21", "endsOn": "2026-11-22", "venue": "Parque de la Industria, Ciudad de Guatemala", "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"},
-        {"key": "cumbre-5", "variantId": "HM-4311040-CUMBRE-GUATEMALA-2026-VIP", "label": "Guatemala · VIP", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=498d", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "c26d1bw2", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE GUATEMALA 2026 - VIP A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2026-11-21", "endsOn": "2026-11-22", "venue": "Parque de la Industria, Ciudad de Guatemala", "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"},
-        {"key": "cumbre-6", "variantId": "HM-4311040-CUMBRE-GUATEMALA-2026-PLATINO", "label": "Guatemala · Platino", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/I108418590E?ap=4b8e", "expect": {"host": "pay.hotmart.com", "path": "/J94318633N", "off": "f23ol9qd", "product": "CUMBRE DE LOS MILLONARIOS CONSCIENTES", "offerName": "CUMBRE GUATEMALA 2026 - PLATINO A"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "startsOn": "2026-11-21", "endsOn": "2026-11-22", "venue": "Parque de la Industria, Ciudad de Guatemala", "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"},
-        {"key": "cumbre-7", "variantId": "HM-4311040-CUMBRE-PERU-2026-GENERAL", "label": "Perú · General", "type": "checkout", "verification": "verified", "startsOn": "2026-11-14", "endsOn": "2026-11-15", "venue": "Convexia Expo Center, Lima", "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima", "block": "Evento finalizado el 15/11/2026. El 22/11 el HotLink lleva a la ficha del marketplace con la oferta no disponible."},
-        {"key": "cumbre-8", "variantId": "HM-4311040-CUMBRE-PERU-2026-VIP", "label": "Perú · VIP", "type": "checkout", "verification": "pending", "startsOn": "2026-11-14", "endsOn": "2026-11-15", "venue": "Convexia Expo Center, Lima", "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima", "block": "Evento finalizado el 15/11/2026. Destino nunca verificado: sala de espera de Hotmart el 14 y el 15/11."},
-        {"key": "cumbre-9", "variantId": "HM-4311040-CUMBRE-PERU-2026-PLATINO", "label": "Perú · Platino", "type": "checkout", "verification": "pending", "startsOn": "2026-11-14", "endsOn": "2026-11-15", "venue": "Convexia Expo Center, Lima", "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima", "block": "Evento finalizado el 15/11/2026. Destino nunca verificado: sala de espera de Hotmart el 14 y el 15/11."}
-      ]
+     "key": "cumbre-1",
+     "label": "España · General",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=487d",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "startsOn": "2027-01-30",
+     "endsOn": "2027-01-31",
+     "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"
     },
     {
-      "slug": "real-change",
-      "productId": "8744889",
-      "productKey": "RC",
-      "name": "Real Change",
-      "category": "Audios",
-      "summary": "Píldoras de audio para empezar a explorar el desarrollo personal. Es la puerta de entrada al trabajo de Javi Rodríguez.",
-      "details": ["Píldoras de audio", "Pago único", "Sin clases en vivo"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "real-change-1", "variantId": "HM-8744889-CHECKOUT-REAL-CHANGE", "label": "Real Change · pago único", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/M108432604L?ap=6144", "expect": {"host": "pay.hotmart.com", "path": "/Y108060062A", "off": "buriwer3", "product": "REAL CHANGE - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}},
-        {"key": "real-change-2", "variantId": "HM-8744889-PAGINA-REAL-CHANGE", "label": "Página del programa", "type": "landing", "verification": "verified", "url": "https://go.hotmart.com/M108432604L?ap=05e3", "expect": {"host": "emb.millonariosconscientes.eu", "path": "/real-change"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Página informativa del programa. Su botón de compra lleva al mismo checkout y conserva tu enlace de embajador."}
-      ]
+     "key": "cumbre-2",
+     "label": "España · VIP",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=7dac",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "startsOn": "2027-01-30",
+     "endsOn": "2027-01-31",
+     "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"
     },
     {
-      "slug": "metodo-pac",
-      "productId": "8745105",
-      "productKey": "PAC",
-      "name": "Método PAC",
-      "category": "Relaciones",
-      "summary": "Formación grabada sobre relaciones de pareja desde la conciencia, para quienes están en pareja, solteros o tras una ruptura. No es terapia ni la sustituye.",
-      "details": ["Contenido grabado de 20 a 30 minutos al día", "Comunidad de WhatsApp", "Acceso durante un año"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "metodo-pac-1", "variantId": "HM-8745105-CHECKOUT-METODO-PAC", "label": "Método PAC · acceso 1 año", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/Y108432605N?ap=30bd", "expect": {"host": "pay.hotmart.com", "path": "/A108060440D", "off": "katvx0rq", "product": "MÉTODO PAC - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}},
-        {"key": "metodo-pac-2", "variantId": "HM-8745105-PAGINA-METODO-PAC", "label": "Página del programa", "type": "landing", "verification": "verified", "url": "https://go.hotmart.com/Y108432605N?ap=3b75", "expect": {"host": "emb.millonariosconscientes.eu", "path": "/metodo-pac"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Página informativa del programa. Su botón de compra lleva al mismo checkout y conserva tu enlace de embajador."}
-      ]
+     "key": "cumbre-3",
+     "label": "España · Platino",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=a2ef",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "startsOn": "2027-01-30",
+     "endsOn": "2027-01-31",
+     "note": "30 y 31 de enero de 2027 · Casino Aranjuez, Madrid"
     },
     {
-      "slug": "fuerza-al-poder",
-      "productId": "8745224",
-      "productKey": "FAP",
-      "name": "Fuerza al Poder",
-      "category": "Conciencia aplicada",
-      "summary": "La parte de conciencia del ecosistema Millonarios Conscientes, con módulos, clases en vivo y comunidad. No incluye las rutas de habilidades ni los Jueves de Monetización de Millonarios Conscientes.",
-      "details": ["Diagnóstico inicial de 12 preguntas", "Cinco módulos de Conciencia Aplicada", "Dos clases en vivo al mes y comunidad"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "fuerza-al-poder-1", "variantId": "HM-8745224-CHECKOUT-ANUALIDAD", "label": "Anualidad", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/A108512043J?ap=a34a", "expect": {"host": "pay.hotmart.com", "path": "/J108060630C", "off": "zhqionkl", "product": "FUERZA AL PODER - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Suscripción con cobro anual. Revisa la renovación en el checkout."},
-        {"key": "fuerza-al-poder-2", "variantId": "HM-8745224-CHECKOUT-MENSUALIDAD", "label": "Mensualidad", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/A108512043J?ap=c391", "expect": {"host": "pay.hotmart.com", "path": "/J108060630C", "off": "p9h61lif", "product": "FUERZA AL PODER - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Suscripción con cobro mensual: se renueva automáticamente cada mes."},
-        {"key": "fuerza-al-poder-3", "variantId": "HM-8745224-PAGINA-FUERZA-AL-PODER", "label": "Página del programa", "type": "landing", "verification": "verified", "url": "https://go.hotmart.com/A108512043J?ap=3c60", "expect": {"host": "emb.millonariosconscientes.eu", "path": "/fuerza-al-poder"}, "note": "Puedes comprar directamente con las modalidades anual o mensual.", "block": "C-10: el 22/11 la página muestra un contador por sesión («Tu acceso con el precio de esta página se cierra en 15:00») que se reinicia en cada sesión, mientras el checkout mantiene el precio de la ficha. No enlazar hasta que Miguel decida o soporte confirme que el plazo es real. El ref sí se conserva."}
-      ]
+     "key": "cumbre-4",
+     "label": "Guatemala · General",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=e1bd",
+     "verifiedWindow": {
+      "from": "2026-11-22",
+      "through": "2026-12-06"
+     },
+     "startsOn": "2026-11-21",
+     "endsOn": "2026-11-22",
+     "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"
     },
     {
-      "slug": "millonarios-conscientes",
-      "productId": "8744770",
-      "productKey": "MC",
-      "name": "Millonarios Conscientes",
-      "category": "Comunidad y formación",
-      "summary": "El programa completo: comunidad y formación sobre conciencia y monetización, con sesiones semanales, rutas de aprendizaje y aplicación propia.",
-      "details": ["Misa de los Lunes y Jueves de Monetización", "Rutas de aprendizaje y comunidad", "Aplicación del programa"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "millonarios-conscientes-1", "variantId": "HM-8744770-ANUALIDAD", "label": "Anualidad", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/T108432603S?ap=57b4", "expect": {"host": "pay.hotmart.com", "path": "/S108059881C", "off": "v4m7pqdr", "product": "MILLONARIOS CONSCIENTES - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Suscripción con cobro anual. Revisa la renovación en el checkout."},
-        {"key": "millonarios-conscientes-2", "variantId": "HM-8744770-SEMESTRALIDAD", "label": "Semestralidad", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/T108432603S?ap=b357", "expect": {"host": "pay.hotmart.com", "path": "/S108059881C", "off": "fv511iq9", "product": "MILLONARIOS CONSCIENTES - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}, "note": "Suscripción con cobro semestral: se renueva automáticamente."}
-      ]
+     "key": "cumbre-5",
+     "label": "Guatemala · VIP",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=498d",
+     "verifiedWindow": {
+      "from": "2026-11-22",
+      "through": "2026-12-06"
+     },
+     "startsOn": "2026-11-21",
+     "endsOn": "2026-11-22",
+     "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"
     },
     {
-      "slug": "millonarios-conscientes-vitalicio",
-      "productId": "8743023",
-      "productKey": "MCV",
-      "name": "Millonarios Conscientes Vitalicio",
-      "category": "Comunidad y formación",
-      "summary": "El mismo programa Millonarios Conscientes con acceso vitalicio y un solo pago.",
-      "details": ["Mismo contenido que Millonarios Conscientes", "Acceso vitalicio", "Sin renovaciones"],
-      "warrantyDays": null,
-      "offers": [
-        {"key": "millonarios-conscientes-vitalicio-1", "variantId": "HM-8743023-MILLONARIOS-CONSCIENTES-VITALICIO", "label": "Acceso vitalicio", "type": "checkout", "verification": "verified", "url": "https://go.hotmart.com/D108432602D?ap=6268", "expect": {"host": "pay.hotmart.com", "path": "/L108056351V", "off": "811tn3ag", "product": "MILLONARIOS CONSCIENTES VITALICIO - EMB"}, "verifiedWindow": {"from": "2026-11-22", "through": "2026-12-06"}}
-      ]
+     "key": "cumbre-6",
+     "label": "Guatemala · Platino",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/I108418590E?ap=4b8e",
+     "verifiedWindow": {
+      "from": "2026-11-22",
+      "through": "2026-12-06"
+     },
+     "startsOn": "2026-11-21",
+     "endsOn": "2026-11-22",
+     "note": "21 y 22 de noviembre de 2026 · Parque de la Industria, Ciudad de Guatemala"
+    },
+    {
+     "key": "cumbre-7",
+     "label": "Perú · General",
+     "type": "checkout",
+     "verification": "verified",
+     "startsOn": "2026-11-14",
+     "endsOn": "2026-11-15",
+     "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima",
+     "block": true
+    },
+    {
+     "key": "cumbre-8",
+     "label": "Perú · VIP",
+     "type": "checkout",
+     "verification": "pending",
+     "startsOn": "2026-11-14",
+     "endsOn": "2026-11-15",
+     "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima",
+     "block": true
+    },
+    {
+     "key": "cumbre-9",
+     "label": "Perú · Platino",
+     "type": "checkout",
+     "verification": "pending",
+     "startsOn": "2026-11-14",
+     "endsOn": "2026-11-15",
+     "note": "14 y 15 de noviembre de 2026 · Convexia Expo Center, Lima",
+     "block": true
     }
-  ]
+   ]
+  },
+  {
+   "slug": "real-change",
+   "name": "Real Change",
+   "category": "Audios",
+   "summary": "Píldoras de audio para empezar a explorar el desarrollo personal. Es la puerta de entrada al trabajo de Javi Rodríguez.",
+   "details": [
+    "Píldoras de audio",
+    "Pago único",
+    "Sin clases en vivo"
+   ],
+   "offers": [
+    {
+     "key": "real-change-1",
+     "label": "Real Change · pago único",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/M108432604L?ap=6144",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     }
+    },
+    {
+     "key": "real-change-2",
+     "label": "Página del programa",
+     "type": "landing",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/M108432604L?ap=05e3",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Página informativa del programa. Su botón de compra lleva al mismo checkout y conserva tu enlace de embajador."
+    }
+   ]
+  },
+  {
+   "slug": "metodo-pac",
+   "name": "Método PAC",
+   "category": "Relaciones",
+   "summary": "Formación grabada sobre relaciones de pareja desde la conciencia, para quienes están en pareja, solteros o tras una ruptura. No es terapia ni la sustituye.",
+   "details": [
+    "Contenido grabado de 20 a 30 minutos al día",
+    "Comunidad de WhatsApp",
+    "Acceso durante un año"
+   ],
+   "offers": [
+    {
+     "key": "metodo-pac-1",
+     "label": "Método PAC · acceso 1 año",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/Y108432605N?ap=30bd",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     }
+    },
+    {
+     "key": "metodo-pac-2",
+     "label": "Página del programa",
+     "type": "landing",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/Y108432605N?ap=3b75",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Página informativa del programa. Su botón de compra lleva al mismo checkout y conserva tu enlace de embajador."
+    }
+   ]
+  },
+  {
+   "slug": "fuerza-al-poder",
+   "name": "Fuerza al Poder",
+   "category": "Conciencia aplicada",
+   "summary": "La parte de conciencia del ecosistema Millonarios Conscientes, con módulos, clases en vivo y comunidad. No incluye las rutas de habilidades ni los Jueves de Monetización de Millonarios Conscientes.",
+   "details": [
+    "Diagnóstico inicial de 12 preguntas",
+    "Cinco módulos de Conciencia Aplicada",
+    "Dos clases en vivo al mes y comunidad"
+   ],
+   "offers": [
+    {
+     "key": "fuerza-al-poder-1",
+     "label": "Anualidad",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/A108512043J?ap=a34a",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Suscripción con cobro anual. Revisa la renovación en el checkout."
+    },
+    {
+     "key": "fuerza-al-poder-2",
+     "label": "Mensualidad",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/A108512043J?ap=c391",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Suscripción con cobro mensual: se renueva automáticamente cada mes."
+    },
+    {
+     "key": "fuerza-al-poder-3",
+     "label": "Página del programa",
+     "type": "landing",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/A108512043J?ap=3c60",
+     "note": "Puedes comprar directamente con las modalidades anual o mensual.",
+     "block": true
+    }
+   ]
+  },
+  {
+   "slug": "millonarios-conscientes",
+   "name": "Millonarios Conscientes",
+   "category": "Comunidad y formación",
+   "summary": "El programa completo: comunidad y formación sobre conciencia y monetización, con sesiones semanales, rutas de aprendizaje y aplicación propia.",
+   "details": [
+    "Misa de los Lunes y Jueves de Monetización",
+    "Rutas de aprendizaje y comunidad",
+    "Aplicación del programa"
+   ],
+   "offers": [
+    {
+     "key": "millonarios-conscientes-1",
+     "label": "Anualidad",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/T108432603S?ap=57b4",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Suscripción con cobro anual. Revisa la renovación en el checkout."
+    },
+    {
+     "key": "millonarios-conscientes-2",
+     "label": "Semestralidad",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/T108432603S?ap=b357",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     },
+     "note": "Suscripción con cobro semestral: se renueva automáticamente."
+    }
+   ]
+  },
+  {
+   "slug": "millonarios-conscientes-vitalicio",
+   "name": "Millonarios Conscientes Vitalicio",
+   "category": "Comunidad y formación",
+   "summary": "El mismo programa Millonarios Conscientes con acceso vitalicio y un solo pago.",
+   "details": [
+    "Mismo contenido que Millonarios Conscientes",
+    "Acceso vitalicio",
+    "Sin renovaciones"
+   ],
+   "offers": [
+    {
+     "key": "millonarios-conscientes-vitalicio-1",
+     "label": "Acceso vitalicio",
+     "type": "checkout",
+     "verification": "verified",
+     "url": "https://go.hotmart.com/D108432602D?ap=6268",
+     "verifiedWindow": {
+      "from": "2026-11-30",
+      "through": "2026-12-14"
+     }
+    }
+   ]
+  }
+ ]
 }

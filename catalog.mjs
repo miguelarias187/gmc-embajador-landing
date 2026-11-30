@@ -6,6 +6,17 @@ export function chileDate(now = new Date()) {
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const HOTLINK = /^https:\/\/go\.hotmart\.com\/[A-Z0-9]+\?ap=[A-Za-z0-9]+$/;
 const CAMPAIGN = /^GMC(-[A-Z0-9]{1,16}){1,6}$/;
+const CAMPAIGN_CUTOFF = /^(\d{4}-\d{2}-\d{2})T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{3})?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/;
+
+export function campaignVisible(c, now = Date.now()) {
+  if (c?.enabled !== true || !/^https:\/\/emb\.millonariosconscientes\.eu\/[A-Za-z0-9/_-]+$/.test(c.url ?? '')) return false;
+  const day = typeof c.until === 'string' && CAMPAIGN_CUTOFF.exec(c.until)?.[1];
+  if (!day) return false;
+  const midnight = Date.parse(day);
+  if (!Number.isFinite(midnight) || new Date(midnight).toISOString().slice(0, 10) !== day) return false;
+  const until = Date.parse(c.until);
+  return Number.isFinite(until) && now < until;
+}
 
 // Estado legible de una variante. El orden de las comprobaciones es deliberado:
 // un evento terminado o un bloqueo documentado prevalecen sobre cualquier verificación.

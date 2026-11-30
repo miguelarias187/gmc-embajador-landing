@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "media": {
     "enabled": true,
     "video": "./media/presentacion-miguel-720.mp4",
@@ -9,6 +9,13 @@
     "provider": "none",
     "endpoint": null
   },
-  "builtAt": "2026-11-22T21:41:45.067Z",
-  "candidate": false
+  "campaign": {
+    "enabled": true,
+    "eyebrow": "Clase online gratuita · Domingo 6 de diciembre",
+    "title": "El último salto de 2026, con Javi Rodríguez",
+    "text": "Cómo cerrar 2026 con el último peak de resultados para construir tu 2027. 14:00 Chile · 12:00 Colombia. La página de registro muestra tu hora local.",
+    "cta": "Reservar mi plaza gratis",
+    "url": "https://emb.millonariosconscientes.eu/lzto/794JT",
+    "until": "2026-12-06T14:00:00-03:00"
+  }
 }

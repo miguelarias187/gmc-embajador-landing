@@ -1,9 +1,10 @@
-import {beacon, isActive, offerState, outboundUrl, validCampaign} from './catalog.mjs';
+import {beacon, campaignVisible, isActive, offerState, outboundUrl, validCampaign} from './catalog.mjs';
 
 const catalog = document.querySelector('#catalog');
 const detail = document.querySelector('#detail');
 const preview = location.hostname === '127.0.0.1' && location.port === '4317';
-const campaign = validCampaign(new URLSearchParams(location.search).get('c'));
+const query = new URLSearchParams(location.search);
+const campaign = query.getAll('c').length === 1 ? validCampaign(query.get('c')) : null; // un único c válido; otros parámetros (fbclid, utm_*) se ignoran y nunca salen hacia Hotmart
 let analytics = {provider: 'none', endpoint: null};
 
 const make = (tag, text, className) => {
@@ -92,7 +93,7 @@ function renderOffer(offer) {
     go.rel = 'sponsored noopener noreferrer';
     go.setAttribute('aria-label', (primary ? 'Ir al pago en Hotmart: ' : 'Ver la página del programa: ') + offer.label + ' (enlace de afiliado)');
     go.addEventListener('click', () => count('click', offer.key));
-    option.append(go, make('p', 'Enlace de afiliado de Miguel · se abre Hotmart', 'micro'));
+    option.append(go, make('p', 'Enlace de afiliado independiente · se abre Hotmart', 'micro'));
   }
   if (preview) {
     const diag = make('p', '', 'diag');
@@ -103,13 +104,16 @@ function renderOffer(offer) {
 }
 
 function renderDetail(product) {
+  const title = detail.querySelector('h1');
   if (!product) {
-    detail.append(make('h1', 'Ficha no disponible'), link('Ver programas', withCampaign('./index.html#programas'), 'button'));
+    title.textContent = 'Ficha no disponible';
+    detail.append(link('Ver programas', withCampaign('./index.html#programas'), 'button'));
     return;
   }
-  document.title = product.name + ' · Miguel Arias, embajador independiente';
+  document.title = product.name + ' · Eleva tu Horizonte';
   const head = make('header', '', 'detail-head');
-  head.append(make('p', product.category, 'eyebrow'), make('h1', product.name), make('p', product.summary, 'lead'), list(product.details, 'ticks'));
+  title.textContent = product.name;
+  head.append(make('p', product.category, 'eyebrow'), title, make('p', product.summary, 'lead'), list(product.details, 'ticks'));
   detail.append(head, make('h2', 'Modalidades'));
   const active = product.offers.filter(o => isActive(o));
   const rest = product.offers.filter(o => !isActive(o));
@@ -130,7 +134,7 @@ function renderDetail(product) {
     'Confirma en Hotmart el precio final, la moneda y los impuestos de tu país.',
     'Revisa si la modalidad se renueva y cuál es el plazo de garantía.',
     'Paga solo en Hotmart. Nunca por transferencia ni a cuentas personales.',
-    'Miguel puede recibir una comisión si compras con estos enlaces de afiliado.'
+    'Eleva tu Horizonte puede recibir una comisión si compras con estos enlaces de afiliado.'
   ], 'ticks'));
   detail.append(before);
 }
@@ -138,28 +142,55 @@ function renderDetail(product) {
 function mountVideo(media) {
   const film = document.querySelector('#film');
   if (!film) return;
-  if (!(preview || media?.enabled)) {
-    document.querySelector('#video-caption').textContent = 'Mi experiencia en la Cumbre de Santiago, en mis palabras. Reflexión personal; no es una promesa de resultados.';
-    return;
-  }
+  const caption = document.querySelector('#video-caption');
+  const showFallbackCaption = () => {
+    caption.textContent = 'Mi experiencia en la Cumbre de Santiago, en mis palabras. Miguel Arias, embajador independiente. Reflexión personal; no es una promesa de resultados.';
+  };
+  if (!media || !(preview || media.enabled)) return showFallbackCaption();
   const video = make('video');
   video.controls = true;
   video.playsInline = true;
   video.preload = 'none';
   video.poster = media.poster;
   video.src = media.video;
-  video.setAttribute('aria-label', 'Yo también desconfié: video de Miguel Arias sobre la Cumbre, con subtítulos integrados');
+  video.setAttribute('aria-label', 'Yo también desconfié: video de Miguel Arias, embajador independiente de Millonarios Conscientes, con subtítulos integrados');
   video.addEventListener('play', () => count('click', 'video'), {once: true});
   const fallback = [...film.childNodes];
-  video.addEventListener('error', () => { film.classList.remove('has-video'); film.replaceChildren(...fallback); }, {once: true});
+  video.addEventListener('error', () => {
+    film.classList.remove('has-video');
+    film.replaceChildren(...fallback);
+    showFallbackCaption();
+  }, {once: true});
   film.classList.add('has-video');
   film.replaceChildren(video);
-  if (preview && !media.enabled) document.querySelector('#video-caption').textContent += ' Vista local: publicación del video pendiente de autorización.';
+  if (preview && !media.enabled) caption.textContent += ' Vista local: publicación del video pendiente de autorización.';
 }
 
 function wireInternalLinks() {
   if (!campaign) return;
   for (const a of document.querySelectorAll('a[href^="./"]')) a.href = withCampaign(a.getAttribute('href'));
+}
+
+function renderCampaign(c) {
+  const band = document.querySelector('#campana');
+  if (!band || !campaignVisible(c)) return;
+  band.querySelector('#campana-eyebrow').textContent = c.eyebrow ?? '';
+  band.querySelector('#campana-titulo').textContent = c.title ?? '';
+  band.querySelector('#campana-texto').textContent = c.text ?? '';
+  const cta = band.querySelector('#campana-cta');
+  cta.textContent = c.cta ?? 'Reservar';
+  cta.href = c.url; // el clic se cuenta con data-track="cta-campana"
+  band.hidden = false;
+  const hideWhenExpired = () => {
+    const remaining = Date.parse(c.until) - Date.now();
+    if (!campaignVisible(c)) {
+      band.hidden = true;
+      cta.removeAttribute('href');
+    } else {
+      setTimeout(hideWhenExpired, Math.max(1, Math.min(remaining, 2_147_483_647)));
+    }
+  };
+  hideWhenExpired();
 }
 
 async function load() {
@@ -176,8 +207,9 @@ async function load() {
   }
   mountVideo(site.media);
   wireInternalLinks();
+  renderCampaign(site.campaign);
   const {products} = await productsResponse.json();
-  const selected = new URLSearchParams(location.search).get('producto');
+  const selected = query.get('producto');
   const product = detail ? products.find(item => item.slug === selected) : null;
   if (catalog) { renderNextEvent(products); renderCards(products); }
   if (detail) renderDetail(product);
