@@ -41,7 +41,7 @@ a{color:inherit;text-underline-offset:.22em}
 .mast nav{display:flex;gap:clamp(.75rem,2.6vw,2rem);font-size:.8125rem;font-weight:500;letter-spacing:.04em}
 .mast nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none;padding:.75rem .1rem;color:var(--muted)}
 .mast nav a:hover{color:var(--oro-claro)}
-@media (max-width:40rem){.mast nav a:not(:first-child){display:none}}
+@media (max-width:40rem){.mast nav a:not(.nav-key){display:none}.mast nav{gap:1rem;font-size:.75rem}}
 
 /* Tipografía */
 .eyebrow{text-transform:uppercase;font-size:.75rem;letter-spacing:.2em;font-weight:600;color:var(--oro);margin:0 0 .8rem}
@@ -186,3 +186,56 @@ p{text-wrap:pretty}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.mast,.next,.button,.disclosure{display:none}body{background:#fff;color:#000}h1,h2,h3{color:#000}}
+
+/* v0.4.0 · evolución editorial (16/12/2026): historia, reflexiones, referentes y lecturas */
+.with-avatar{display:inline-flex;align-items:center;gap:.75rem;text-align:left}
+.avatar{width:3rem;height:3rem;border-radius:50%;object-fit:cover;object-position:50% 30%;border:1px solid #F4C37288;flex:none}
+
+/* Historia por momentos */
+.portrait{margin:1.6rem 0 1.4rem;max-width:20rem;position:relative}
+.portrait img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:1.2rem;box-shadow:0 30px 60px -30px #000,0 0 0 1px #F4C37233}
+.portrait::after{content:"";position:absolute;inset:0 0 2rem;border-radius:1.2rem;background:linear-gradient(180deg,transparent 60%,#ECA34422);pointer-events:none}
+.portrait figcaption{font-size:.75rem;color:var(--soft);margin-top:.6rem;letter-spacing:.04em}
+.chapters{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem;border-left:1px solid #F4C37244;padding-left:1.25rem}
+.chapters li{position:relative}
+.chapters li::before{content:"";position:absolute;left:calc(-1.25rem - 5px);top:.45rem;width:9px;height:9px;transform:rotate(45deg);background:var(--grad)}
+.chapters strong{display:block;font:600 .7rem/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--oro);margin-bottom:.3rem}
+.chapters p{margin:0}
+.promise{margin:1.8rem 0 0;padding:1.2rem 1.4rem;border-radius:var(--radius);background:linear-gradient(135deg,#3b2614,#2a1a0d);border:1px solid #F4C37244}
+.promise p{margin:0;font:italic 500 clamp(1.25rem,3.4vw,1.5rem)/1.35 var(--serif);color:var(--crema);max-width:none}
+
+/* Reflexiones */
+.reflections{padding-block:clamp(3rem,8vw,5rem);background:radial-gradient(70% 120% at 15% 0%,#ECA34426,transparent 60%),radial-gradient(60% 100% at 100% 100%,#5B392B66,transparent 70%),var(--bg-2);border-block:1px solid var(--line)}
+.quotes{list-style:none;padding:0;margin:1.8rem 0 0;display:grid;grid-auto-flow:column;grid-auto-columns:min(80%,19rem);gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem;scrollbar-width:thin;scrollbar-color:#5b4330 transparent}
+.quotes li{scroll-snap-align:start;display:flex;align-items:flex-end;min-height:11rem;padding:1.4rem;border-radius:var(--radius);background:linear-gradient(160deg,#3a2512,#22160c);border:1px solid #F4C37233;position:relative}
+.quotes li::before{content:"“";position:absolute;top:.2rem;left:1rem;font:500 4rem/1 var(--serif);color:#F4C37266}
+.quotes p{margin:0;font:500 1.35rem/1.3 var(--serif);color:var(--crema);text-wrap:balance}
+.credit{font-size:.75rem;color:var(--soft);margin:1rem 0 0}
+
+/* Referentes que elevan */
+.referents{padding-block:clamp(3.5rem,9vw,6rem)}
+.shelf{list-style:none;padding:0;margin:0 0 1.6rem;display:grid;grid-auto-flow:column;grid-auto-columns:min(72%,16rem);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.8rem;scrollbar-width:thin;scrollbar-color:#5b4330 transparent}
+.shelf li{scroll-snap-align:start}
+.shelf figure{margin:0}
+.shelf img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:1rem;box-shadow:0 24px 50px -28px #000,0 0 0 1px #F4C37226}
+.shelf figcaption{display:grid;gap:.1rem;margin-top:.7rem;font-size:.8125rem}
+.shelf figcaption strong{font-weight:600;color:var(--crema)}
+.shelf figcaption span{color:var(--muted);font-style:italic;font-family:var(--serif);font-size:1rem}
+@media (min-width:64rem){.shelf{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible}}
+
+/* Lecturas que transforman */
+.readings{padding-block:clamp(3.5rem,9vw,6rem);background:linear-gradient(180deg,var(--negro),#24160d 40%,#2c1b10 70%,var(--negro));border-block:1px solid var(--line)}
+.books{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:1rem}
+.book{position:relative;padding:1.4rem 1.3rem 1.3rem 1.9rem;border-radius:.4rem 1rem 1rem .4rem;background:linear-gradient(135deg,var(--card-2),var(--card));border:1px solid var(--line);box-shadow:0 18px 40px -26px #000;display:flex;flex-direction:column;gap:.35rem}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:.7rem;border-radius:.4rem 0 0 .4rem;background:var(--spine,var(--grad))}
+.b1{--spine:linear-gradient(180deg,#F3D3A0,#ECA344)}
+.b2{--spine:linear-gradient(180deg,#ECA344,#5B392B)}
+.b3{--spine:linear-gradient(180deg,#8a5a34,#5B392B)}
+.b4{--spine:linear-gradient(180deg,#F4C372,#b8732a)}
+.b5{--spine:linear-gradient(180deg,#5B392B,#3a2418)}
+.b6{--spine:linear-gradient(180deg,#EFE7DC,#cbbca9)}
+.book-title{margin:0;font:500 1.4rem/1.15 var(--serif);color:var(--crema);text-wrap:balance}
+.book-author{margin:0;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+.book-practice{margin:.6rem 0 0;padding-top:.7rem;border-top:1px dashed #F4C37233;color:var(--muted);font-size:.9375rem}
+.book-practice::before{content:"Para aplicar · ";color:var(--oro-claro);font-weight:600}
+@media (min-width:52rem){.books{grid-template-columns:repeat(3,1fr)}}

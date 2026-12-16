@@ -1,16 +1,16 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "media": {
     "enabled": true,
     "video": "./media/presentacion-miguel-720.mp4",
-    "poster": "./media/presentacion-miguel-poster.jpg"
+    "poster": "./assets/miguel/poster-video-38s.jpg"
   },
   "analytics": {
     "provider": "none",
     "endpoint": null
   },
   "campaign": {
-    "enabled": true,
+    "enabled": false,
     "eyebrow": "Clase online gratuita · Domingo 6 de diciembre",
     "title": "El último salto de 2026, con Javi Rodríguez",
     "text": "Cómo cerrar 2026 con el último peak de resultados para construir tu 2027. 14:00 Chile · 12:00 Colombia. La página de registro muestra tu hora local.",
